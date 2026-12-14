@@ -42,9 +42,9 @@
   "author": "Joann JOUSSELIN",
   "license": "MIT",
   "devDependencies": {
-    "@stryker-mutator/core": "^7.1.1",
-    "@stryker-mutator/typescript-checker": "^7.1.1",
-    "@stryker-mutator/vitest-runner": "^7.1.1",
+    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/typescript-checker": "^10.1.1",
+    "@stryker-mutator/vitest-runner": "^10.1.1",
     "@typescript-eslint/eslint-plugin": "^6.3.0",
     "@typescript-eslint/parser": "^6.3.0",
     "@vitest/coverage-v8": "^5.1.2",
