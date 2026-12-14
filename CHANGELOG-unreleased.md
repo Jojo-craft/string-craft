@@ -2,6 +2,10 @@
 
 ## 📦 [Unreleased]
 
+### 🦺 Security
+
+- Updating the development dependencies to fix the reported vulnerabilities. Nothing changes for the consumers of the package.
+
 ### 💡 Ideas for future release
 
 - `formatNumber(string): string` (replace '.' by ',')

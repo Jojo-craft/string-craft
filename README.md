@@ -382,6 +382,8 @@ please keep this cap ;)
 
 ### Install
 
+Node 24 is required, or 22.13 and later on the 22 line.
+
 ```shell
 npm install
 ```
