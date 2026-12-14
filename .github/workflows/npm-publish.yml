@@ -14,7 +14,7 @@ jobs:
       - name: Setup Node (build)
         uses: actions/setup-node@v3
         with:
-          node-version: '18.x'
+          node-version: '24.x'
           registry-url: 'https://registry.npmjs.org'
           
       - name: Run linter, build and tests 🔧
@@ -34,7 +34,7 @@ jobs:
       - name: Setup Node (deploy)
         uses: actions/setup-node@v3
         with:
-          node-version: '18.x'
+          node-version: '24.x'
           registry-url: 'https://registry.npmjs.org'
           
       - name: Publish package on NPM 📦
