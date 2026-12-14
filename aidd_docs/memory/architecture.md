@@ -32,3 +32,4 @@
 - Importing `String` shadows the global one in the importing file; inside `src/string.ts` the name is the class too.
 - `tsconfig.json` emits ES modules while `package.json` declares no module type, so Node reads the output as CommonJS.
 - `npm test` starts vitest in watch mode outside CI and never exits; use `npx vitest run`.
+- A `dist/` folder newer than the sources makes Stryker's TypeScript checker skip its build and flag no compile error; `pretest:mutation` deletes it.

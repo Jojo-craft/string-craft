@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "test": "vitest",
     "test:coverage": "vitest --coverage",
-    "test:mutation": "stryker run"
+    "test:mutation": "stryker run",
+    "pretest:mutation": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "repository": {
     "type": "git",
